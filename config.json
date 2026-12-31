@@ -1,10 +1,20 @@
 {
   "name": "HomeExchange Info",
   "description": "Tagesaktuelles Info-Bild für Gäste aus Home Assistant",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "image": "https://raw.githubusercontent.com/philiphommel-hub/homeexchange-display/main/homeexchange_info.png",
   "url": "https://raw.githubusercontent.com/philiphommel-hub/homeexchange-display/main/homeexchange_info.png",
   "width": 1200,
   "height": 1600,
-  "refresh": 86400
+  "refresh": 86400,
+  "schema": {
+    "type": "object",
+    "properties": {
+      "url": {
+        "type": "string",
+        "title": "Bild-URL",
+        "default": "https://raw.githubusercontent.com/philiphommel-hub/homeexchange-display/main/homeexchange_info.png"
+      }
+    }
+  }
 }
